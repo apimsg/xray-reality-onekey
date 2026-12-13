@@ -23,6 +23,7 @@ Xray **VLESS + TCP + REALITY + Vision** 一键部署脚本。单文件、零依�
 ```bash
 # 默认：端口 23456，伪装站 www.apple.com
 bash install.sh
+bash <(curl -fsSL https://raw.githubusercontent.com/<你>/<仓库>/main/install.sh)
 
 # 自定义端口和伪装站（推荐 443）
 bash install.sh -p 443 -s www.microsoft.com
